@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <url>
+        <loc>https://filipinohomecare.ca/</loc>
+        <priority>1.00</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/services</loc>
+        <priority>0.90</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/our-staff</loc>
+        <priority>0.80</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/photos</loc>
+        <priority>0.70</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/news-articles</loc>
+        <priority>0.70</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/in-memoriam</loc>
+        <priority>0.60</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/contact-us</loc>
+        <priority>0.80</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/join-our-team</loc>
+        <priority>0.60</priority>
+    </url>
+
+    <url>
+        <loc>https://filipinohomecare.ca/forms</loc>
+        <priority>0.50</priority>
+    </url>
+
+</urlset>
